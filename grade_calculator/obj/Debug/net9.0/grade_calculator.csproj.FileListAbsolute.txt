@@ -1,0 +1,14 @@
+/Users/mac/Desktop/C# Assignment/grade_calculator/bin/Debug/net9.0/grade_calculator
+/Users/mac/Desktop/C# Assignment/grade_calculator/bin/Debug/net9.0/grade_calculator.deps.json
+/Users/mac/Desktop/C# Assignment/grade_calculator/bin/Debug/net9.0/grade_calculator.runtimeconfig.json
+/Users/mac/Desktop/C# Assignment/grade_calculator/bin/Debug/net9.0/grade_calculator.dll
+/Users/mac/Desktop/C# Assignment/grade_calculator/bin/Debug/net9.0/grade_calculator.pdb
+/Users/mac/Desktop/C# Assignment/grade_calculator/obj/Debug/net9.0/grade_calculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/Desktop/C# Assignment/grade_calculator/obj/Debug/net9.0/grade_calculator.AssemblyInfoInputs.cache
+/Users/mac/Desktop/C# Assignment/grade_calculator/obj/Debug/net9.0/grade_calculator.AssemblyInfo.cs
+/Users/mac/Desktop/C# Assignment/grade_calculator/obj/Debug/net9.0/grade_calculator.csproj.CoreCompileInputs.cache
+/Users/mac/Desktop/C# Assignment/grade_calculator/obj/Debug/net9.0/grade_calculator.dll
+/Users/mac/Desktop/C# Assignment/grade_calculator/obj/Debug/net9.0/refint/grade_calculator.dll
+/Users/mac/Desktop/C# Assignment/grade_calculator/obj/Debug/net9.0/grade_calculator.pdb
+/Users/mac/Desktop/C# Assignment/grade_calculator/obj/Debug/net9.0/grade_calculator.genruntimeconfig.cache
+/Users/mac/Desktop/C# Assignment/grade_calculator/obj/Debug/net9.0/ref/grade_calculator.dll
